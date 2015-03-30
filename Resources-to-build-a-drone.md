@@ -7,6 +7,7 @@
 * [Selecting ESCs for Your Multirotor](http://blacktieaerial.com/2014/05/04/selecting-escs/)
 * [Lipo battery calculator](http://multicopter.forestblue.nl/lipo_need_calculator.html)
 * [Calculator multicopter](http://www.ecalc.ch/xcoptercalc.php?ecalc&lang=es)
+* [PID] (http://brettbeauregard.com/blog/2011/04/improving-the-beginners-pid-introduction/)
 
 # Videos
 
