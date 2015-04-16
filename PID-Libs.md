@@ -13,3 +13,7 @@
 
 * https://github.com/miaoufkirsh/rb-pid-controller
 
+## Articules
+
+* http://www.slideshare.net/engenheirodanielribeiro/cilamce-danielnicolas
+* http://www.slideshare.net/CamiloVergara1/design-and-development-of-a-hybrid-uav
